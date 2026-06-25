@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Shenu!</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffe6fa, #ffd6e8);
+            color: #333;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px 50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: #d81b60;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            animation: fadeInDown 1.5s ease;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #555;
+            animation: fadeInUp 2s ease;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(216, 27, 96, 0.15);
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 10;
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 2.5s ease;
+        }
+
+        .message {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 40px;
+        }
+
+        .photo-gallery {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .photo {
+            width: 200px;
+            height: 200px;
+            background-color: #fbdce9;
+            border: 6px solid white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d81b60;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: transform 0.3s;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Instructions for where photos go */
+        .photo span {
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* 
+         * When you add an image source below, 
+         * it will cover the placeholder text automatically!
+         */
+        .photo img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Images are hidden until you add a source (src) */
+            opacity: 0; 
+            transition: opacity 0.3s;
+        }
+        
+        .photo img[src]:not([src=""]) {
+            opacity: 1;
+        }
+
+        .photo:hover {
+            transform: scale(1.05) rotate(3deg);
+        }
+
+        .photo:nth-child(even):hover {
+            transform: scale(1.05) rotate(-3deg);
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            color: #ff4081;
+            animation: floatUp 5s linear infinite;
+            z-index: 1;
+            opacity: 0.6;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+            50% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #888;
+            width: 100%;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- This container holds the floating background animation -->
+    <div id="hearts-container"></div>
+
+    <header>
+        <h1>Happy Birthday, Shenu!</h1>
+        <p class="subtitle">To the most amazing person in my life ❤️</p>
+    </header>
+
+    <div class="container">
+        <div class="message">
+            <p>My dearest Shenu,</p>
+            <br>
+            <p>Wishing you the happiest of birthdays! Every moment with you is a treasure, and I am so incredibly lucky to have you by my side. May your day be filled with as much joy, beauty, and love as you bring into my life every single day.</p>
+            <br>
+            <p>Here's to celebrating you today, and to many more beautiful memories together!</p>
+            <br>
+            <p>With all my love,</p>
+            <p><strong>[Your Name]</strong></p>
+        </div>
+
+        <h3>Our Beautiful Memories</h3>
+        <p style="color: #888; font-size: 0.85rem; margin-bottom: 20px;">(Replace the placeholders below with your actual photos!)</p>
+        
+        <div class="photo-gallery">
+            <!-- To add real photos, put the image filename inside the src="" quotes below -->
+            <div class="photo">
+    <span>Add Photo 1</span>
+    <img src="photo1.jpg" alt="Memory 1">
+</div>
+
+<div class="photo">
+    <span>Add Photo 2</span>
+    <img src="photo2.jpg" alt="Memory 2">
+</div>
+
+<div class="photo">
+    <span>Add Photo 3</span>
+    <img src="photo3.jpg" alt="Memory 3">
+</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Made with ❤️ for Shenu
+    </footer>
+
+    <script>
+        // This JavaScript code automatically generates the floating background items
+        const container = document.getElementById('hearts-container');
+        const floatingSymbols = ['❤️', '💖', '✨', '🌸', '🎈'];
+
+        function createFloatingItem() {
+            const item = document.createElement('div');
+            item.classList.add('heart');
+            item.innerText = floatingSymbols[Math.floor(Math.random() * floatingSymbols.length)];
+            
+            // Randomize position across the screen width
+            item.style.left = Math.random() * 100 + 'vw';
+            
+            // Randomize size and speed
+            item.style.fontSize = (Math.random() * 20 + 15) + 'px';
+            item.style.animationDuration = (Math.random() * 4 + 4) + 's';
+            
+            container.appendChild(item);
+
+            // Remove the element after it floats off screen to keep the browser running smoothly
+            setTimeout(() => {
+                item.remove();
+            }, 8000);
+        }
+
+        // Generate a new floating symbol every 400 milliseconds
+        setInterval(createFloatingItem, 400);
+    </script>
+</body>
+</html>
